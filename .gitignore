@@ -1,0 +1,16 @@
+.env
+/.env.production
+/secrets/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+dist/
+uploads/
+*.db
+.DS_Store
